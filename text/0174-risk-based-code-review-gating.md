@@ -1,6 +1,6 @@
 - Start Date: 2026-12-14
 - RFC Type: decision
-- RFC PR: <link> <!-- TODO: fill in once the PR is opened; the PR number becomes this file's number -->
+- RFC PR: https://github.com/getsentry/rfcs/pull/174
 - RFC Status: draft
 
 # Summary
