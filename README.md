@@ -76,3 +76,5 @@ This repository contains RFCs and DACIs. Lost?
 - [0158-web-vitals-as-trace-metrics](text/0158-web-vitals-as-trace-metrics.md): Migrate web vitals (LCP, CLS, INP, FCP, TTFB) from spans to trace metrics in the Sentry JavaScript SDK
 - [0157-distroless-base-images](text/0157-distroless-base-images.md): Distroless base images
 - [0162-capture-sdk-options](text/0162-capture-sdk-options.md): Capture SDK options
+
+- [0174-risk-based-code-review-gating](text/0174-risk-based-code-review-gating.md): Risk-based code review gating with Heimdall
